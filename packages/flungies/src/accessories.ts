@@ -69,17 +69,27 @@ export const ACC_DRAW: Readonly<Record<string, (ctx: DrawContext) => Drawn>> = {
     return capDraw(ctx, true)
   },
   santaHat({ G, A, detail, sw }) {
-    // A soft cone that flops back over the head to a white pom-pom, on a band of white fur.
+    // A soft cone that rises from a band of white fur, flops over to one side, and hangs a white pom-pom past the head.
     const T = -G.hh
     const bw = G.edgeX(T + 5) * 0.96 + 1.2
-    const tip = { x: -bw * 1.05, y: T - 9.5 }
-    let s = `<path d="M${f(-bw * 0.95)} ${f(T + 5)}C${f(-bw * 0.9)} ${f(T - 10)} ${f(bw * 0.2)} ${f(T - 17)} ${f(bw * 0.15)} ${f(T - 15.5)}C${f(-bw * 0.2)} ${f(T - 16)} ${f(tip.x + 3)} ${f(T - 13)} ${f(tip.x)} ${f(tip.y)}C${f(tip.x + 4)} ${f(T - 9)} ${f(bw * 0.7)} ${f(T - 8)} ${f(bw * 0.95)} ${f(T + 5)}Z" fill="${A.base}"/>`
-    if (detail >= 1) s += `<path d="M${f(bw * 0.45)} ${f(T + 2)}Q${f(bw * 0.35)} ${f(T - 5)} ${f(bw * 0.05)} ${f(T - 9)}" fill="none" stroke="${A.shade}" stroke-width="${sw(1.1)}" stroke-linecap="round" opacity="0.45"/>`
+    const base = T + 5
+    const peak = { x: bw * 0.2, y: T - 20 }
+    const tip = { x: bw * 1.16, y: T + 1.5 }
+    let s =
+      `<path d="M${f(-bw * 0.95)} ${f(base)}` +
+      `C${f(-bw * 0.9)} ${f(T - 9)} ${f(-bw * 0.25)} ${f(T - 20)} ${f(peak.x)} ${f(peak.y)}` +
+      `C${f(bw * 0.8)} ${f(T - 20)} ${f(bw * 1.15)} ${f(T - 12)} ${f(tip.x + 0.8)} ${f(tip.y)}` +
+      `L${f(tip.x - 2.4)} ${f(tip.y - 0.6)}` +
+      `C${f(bw * 0.9)} ${f(T - 9)} ${f(bw * 0.62)} ${f(T - 12)} ${f(bw * 0.5)} ${f(T - 8)}` +
+      `C${f(bw * 0.68)} ${f(T - 3)} ${f(bw * 0.9)} ${f(T + 1)} ${f(bw * 0.95)} ${f(base)}Z" fill="${A.base}"/>`
+    // The fold where the cone bends over, inside the hat.
+    if (detail >= 1) s += `<path d="M${f(bw * 0.42)} ${f(T - 7)}Q${f(bw * 0.58)} ${f(T - 14)} ${f(bw * 0.92)} ${f(T - 10)}" fill="none" stroke="${A.shade}" stroke-width="${sw(1.1)}" stroke-linecap="round" opacity="0.5"/>`
+    if (detail >= 2) s += `<path d="M${f(-bw * 0.52)} ${f(T + 1)}Q${f(-bw * 0.4)} ${f(T - 8)} ${f(-bw * 0.02)} ${f(T - 15)}" fill="none" stroke="${A.light}" stroke-width="${sw(1)}" stroke-linecap="round" opacity="0.35"/>`
     // The fur band and the pom-pom.
     s += `<rect x="${f(-bw - 0.8)}" y="${f(T + 1.4)}" width="${f(bw * 2 + 1.6)}" height="7.4" rx="3.7" fill="#FFFFFF"/>`
     if (detail >= 2) for (let x = -bw + 1.5; x < bw; x += 3) s += `<circle cx="${f(x)}" cy="${f(T + 5.1)}" r="1.1" fill="#ECEAF2"/>`
-    s += `<circle cx="${f(tip.x)}" cy="${f(tip.y + 0.8)}" r="4.2" fill="#FFFFFF"/>`
-    if (detail >= 2) s += `<circle cx="${f(tip.x + 1.3)}" cy="${f(tip.y + 2)}" r="1.5" fill="#ECEAF2"/>`
+    s += `<circle cx="${f(tip.x)}" cy="${f(tip.y + 0.6)}" r="4.2" fill="#FFFFFF"/>`
+    if (detail >= 2) s += `<circle cx="${f(tip.x + 1.2)}" cy="${f(tip.y + 1.8)}" r="1.5" fill="#ECEAF2"/>`
     return { front: s }
   },
   witchHat({ G, A, detail, sw }) {
