@@ -2,6 +2,13 @@
 
 Every version of `@flung.dev/connect` on npm. From 0.3.0 on, release-please writes each section from the Conventional Commits that change `packages/connect` (see RELEASING.md at the root of the repository). 0.1.3 and 0.2.0 were set in `package.json` but never published; their changes are in 0.3.0.
 
+## [0.5.1](https://github.com/flung-official/flung-sdk/compare/connect-v0.5.0...connect-v0.5.1) (2026-12-08)
+
+
+### Fixed
+
+* **connect:** check the popup URL and confirm redirects via the API ([c9abbe7](https://github.com/flung-official/flung-sdk/commit/c9abbe70ad065f19ca80e4eef97759afb0b9d2a3))
+
 ## [0.5.0](https://github.com/flung-official/flung-sdk/compare/connect-v0.4.0...connect-v0.5.0) (2026-11-04)
 
 

@@ -2,6 +2,13 @@
 
 Every version of `@flung.dev/sdk` on npm. From 0.2.0 on, release-please writes each section from the Conventional Commits that change `packages/sdk` (see RELEASING.md at the root of the repository).
 
+## [0.10.1](https://github.com/flung-official/flung-sdk/compare/sdk-v0.10.0...sdk-v0.10.1) (2026-12-08)
+
+
+### Fixed
+
+* **sdk:** refuse a plain-http baseUrl unless it is this machine ([c6e1fb6](https://github.com/flung-official/flung-sdk/commit/c6e1fb63f1da371d1d1c55e5fe9fd373a0129e9f))
+
 ## [0.10.0](https://github.com/flung-official/flung-sdk/compare/sdk-v0.9.0...sdk-v0.10.0) (2026-11-12)
 
 
