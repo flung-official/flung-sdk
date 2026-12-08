@@ -153,6 +153,16 @@ const ACCESSORY_SHELF: Readonly<Record<string, { category: StoreCategory; rarity
   trophy: { category: 'gear', rarity: 'rare' },
   laurel: { category: 'headwear', rarity: 'epic' },
   starCrown: { category: 'headwear', rarity: 'legendary' },
+  chefHat: { category: 'headwear', rarity: 'common' },
+  cowboyHat: { category: 'headwear', rarity: 'rare' },
+  gradCap: { category: 'headwear', rarity: 'rare' },
+  sunHat: { category: 'headwear', rarity: 'common' },
+  earmuffs: { category: 'headwear', rarity: 'common' },
+  microphone: { category: 'gear', rarity: 'rare' },
+  laptop: { category: 'gear', rarity: 'rare' },
+  camera: { category: 'gear', rarity: 'common' },
+  candyCane: { category: 'gear', rarity: 'common' },
+  surfboard: { category: 'gear', rarity: 'epic' },
 }
 
 /**
@@ -247,6 +257,8 @@ const earnOf = (key: string): { earn?: EarnRule; level?: number; price?: number 
 const EVENT_OF: Readonly<Record<string, StoreEvent>> = {
   santaHat: 'christmas',
   antlers: 'christmas',
+  candyCane: 'christmas',
+  earmuffs: 'winter',
   'outfit:festive': 'christmas',
   'outfit:santa': 'christmas',
   'aura:snow': 'winter',
@@ -276,6 +288,8 @@ const EVENT_OF: Readonly<Record<string, StoreEvent>> = {
   'outfit:raincoat': 'spring',
   'outfit:sundress': 'summer',
   'outfit:aloha': 'summer',
+  sunHat: 'summer',
+  surfboard: 'summer',
   'aura:leaves': 'autumn',
   'outfit:jumper': 'autumn',
   partyHat: 'birthday',

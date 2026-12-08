@@ -5,6 +5,7 @@ import { EARNED_HAT_DRAW } from './earned-hats.js'
 import { FESTIVE_DRAW } from './festive-hats.js'
 import { HELD_DRAW } from './held.js'
 import { PARTY_DRAW } from './party-hats.js'
+import { WORK_HAT_DRAW } from './work-hats.js'
 import type { Geometry } from './geometry.js'
 import { f } from './random.js'
 import type { AccShading, Shading, Traits } from './traits.js'
@@ -270,6 +271,7 @@ export const ACC_DRAW: Readonly<Record<string, (ctx: DrawContext) => Drawn>> = {
   ...FESTIVE_DRAW,
   ...PARTY_DRAW,
   ...HELD_DRAW,
+  ...WORK_HAT_DRAW,
   ...EARNED_HAT_DRAW,
 }
 

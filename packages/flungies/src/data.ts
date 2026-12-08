@@ -169,6 +169,17 @@ export const ACCESSORIES: readonly Accessory[] = [
   { id: 'trophy', label: 'Trophy', slot: 'hand', weight: 0, colours: ['gold'] },
   { id: 'laurel', label: 'Laurel wreath', above: true, weight: 0, colours: ['gold'] },
   { id: 'starCrown', label: 'Star crown', above: true, weight: 0, colours: ['gold'] },
+  // More to wear and hold, store-only (work-hats.ts, held.ts): appended, weighted 0, so no seed's drawing changes.
+  { id: 'chefHat', label: 'Chef hat', hat: true, weight: 0, colours: ['paper', 'cloud'] },
+  { id: 'cowboyHat', label: 'Cowboy hat', hat: true, weight: 0, colours: ['sand', 'rust', 'night', 'paper'] },
+  { id: 'gradCap', label: 'Graduation cap', hat: true, weight: 0, colours: ['night', 'ocean', 'berry'] },
+  { id: 'sunHat', label: 'Sun hat', hat: true, weight: 0, colours: ['sand', 'paper', 'peach'] },
+  { id: 'earmuffs', label: 'Earmuffs', weight: 0, colours: ['rose', 'paper', 'sky', 'lilac', 'red'] },
+  { id: 'microphone', label: 'Microphone', slot: 'hand', weight: 0, colours: ['night', 'rose', 'gold', 'sky'] },
+  { id: 'laptop', label: 'Laptop', slot: 'hand', weight: 0, colours: ['cloud', 'night', 'rose', 'sky'] },
+  { id: 'camera', label: 'Camera', slot: 'hand', weight: 0, colours: ['night', 'paper', 'mint', 'butter'] },
+  { id: 'candyCane', label: 'Candy cane', slot: 'hand', weight: 0, colours: ['red', 'moss'] },
+  { id: 'surfboard', label: 'Surfboard', slot: 'hand', above: true, weight: 0, colours: ['sky', 'coral', 'butter', 'mint'] },
 ]
 
 /** Where an accessory is worn: its slot, 'head' when it names none. */

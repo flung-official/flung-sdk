@@ -117,4 +117,67 @@ export const HELD_DRAW: Readonly<Record<string, (ctx: DrawContext) => Drawn>> = 
     if (detail >= 2) s += `<path d="M-3.2 -7.2Q-3.2 -3.6 -1.6 -1.8" fill="none" stroke="#FFFFFF" stroke-width="0.7" stroke-linecap="round" opacity="0.5"/>`
     return { front: `<g transform="translate(${f(x + 5)} ${f(y - 3.6)}) rotate(6) scale(1.5)">${s}</g>${nub(ctx, x, y)}` }
   },
+  microphone(ctx) {
+    // A stage microphone: a dark handle, a band, and a round grille with a little mesh.
+    const { A, detail, sw } = ctx
+    const { x, y } = handAt(ctx)
+    let s = `<path d="M-1.5 -2L1.5 -2L1 8Q0 8.8 -1 8Z" fill="${A.base}" stroke="${A.deep}" stroke-width="${sw(0.5)}" stroke-linejoin="round"/>`
+    s += `<rect x="-2.2" y="-3.4" width="4.4" height="2" rx="0.6" fill="${A.shade}"/>`
+    s += `<circle cx="0" cy="-6.6" r="3.8" fill="#9C9AA8" stroke="#6E6C7A" stroke-width="${sw(0.5)}"/>`
+    if (detail >= 1) s += `<path d="M-2.6 -6.6H2.6M0 -9.4V-3.8M-2 -8.4L2 -4.8M2 -8.4L-2 -4.8" stroke="#6E6C7A" stroke-width="0.4" opacity="0.8"/>`
+    if (detail >= 2) s += `<circle cx="-1.3" cy="-8" r="1" fill="#FFFFFF" opacity="0.6"/>`
+    return { front: `<g transform="translate(${f(x + 4.4)} ${f(y - 3)}) rotate(-12) scale(1.45)">${s}</g>${nub(ctx, x, y)}` }
+  },
+  laptop(ctx) {
+    // An open laptop held out to the side, its screen showing a post going out.
+    const { A, detail, sw } = ctx
+    const { x, y } = handAt(ctx)
+    let s = `<path d="M-6 -9L6 -9Q6.8 -9 6.8 -8.2L6.8 0L-6.8 0L-6.8 -8.2Q-6.8 -9 -6 -9Z" fill="${A.base}" stroke="${A.deep}" stroke-width="${sw(0.6)}" stroke-linejoin="round"/>`
+    s += `<rect x="-5.6" y="-7.9" width="11.2" height="6.8" rx="0.6" fill="#1E2350"/>`
+    s += `<path d="M-8.4 0L8.4 0L7.4 2.2L-7.4 2.2Z" fill="${A.shade}" stroke="${A.deep}" stroke-width="${sw(0.5)}" stroke-linejoin="round"/>`
+    if (detail >= 1) {
+      s += `<rect x="-4.4" y="-6.6" width="5.2" height="3" rx="1.1" fill="#86C0FF"/><path d="M-3.6 -3.6L-2.6 -3.6L-4 -2.4Z" fill="#86C0FF"/>`
+      s += `<rect x="1.4" y="-6.2" width="3" height="0.7" rx="0.35" fill="#FFFFFF" opacity="0.6"/><rect x="1.4" y="-4.8" width="2.2" height="0.7" rx="0.35" fill="#FFFFFF" opacity="0.4"/>`
+    }
+    if (detail >= 2) s += `<circle cx="0" cy="-8.45" r="0.3" fill="#FFFFFF" opacity="0.6"/>`
+    return { front: `<g transform="translate(${f(x + 6.6)} ${f(y - 1)}) rotate(-4) scale(1.3)">${s}</g>${nub(ctx, x, y)}` }
+  },
+  camera(ctx) {
+    // A little camera, lens forward, with its flash and shutter button.
+    const { A, detail, sw } = ctx
+    const { x, y } = handAt(ctx)
+    let s = `<rect x="-6" y="-4.6" width="12" height="8.6" rx="1.8" fill="${A.base}" stroke="${A.deep}" stroke-width="${sw(0.6)}"/>`
+    s += `<path d="M-2.6 -4.6L-1.6 -6.4L2.2 -6.4L3.2 -4.6Z" fill="${A.base}" stroke="${A.deep}" stroke-width="${sw(0.5)}" stroke-linejoin="round"/>`
+    s += `<rect x="-6" y="-1.4" width="12" height="2" fill="${A.shade}"/>`
+    s += `<circle cx="0.4" cy="-0.3" r="3.4" fill="#2B2834" stroke="#5C5A68" stroke-width="${sw(0.6)}"/><circle cx="0.4" cy="-0.3" r="1.8" fill="#3E5BA8"/>`
+    if (detail >= 1) s += `<rect x="-5" y="-3.8" width="2" height="1.4" rx="0.4" fill="#FFF3C4"/><rect x="3.4" y="-5.6" width="1.8" height="1" rx="0.4" fill="${A.shade}"/>`
+    if (detail >= 2) s += `<circle cx="-0.4" cy="-1.1" r="0.7" fill="#FFFFFF" opacity="0.7"/>`
+    return { front: `<g transform="translate(${f(x + 5.6)} ${f(y - 2.4)}) rotate(-6) scale(1.35)">${s}</g>${nub(ctx, x, y)}` }
+  },
+  candyCane(ctx) {
+    // A candy cane, its hook over the top, striped in red and white.
+    const { A, detail, sw } = ctx
+    const { x, y } = handAt(ctx)
+    const path = 'M0 8V-6Q0 -10 3.4 -10Q6.8 -10 6.8 -6.4'
+    let s = `<path d="${path}" fill="none" stroke="#FFFFFF" stroke-width="${sw(2.8)}" stroke-linecap="round"/>`
+    s += `<path d="${path}" fill="none" stroke="${A.base}" stroke-width="${sw(2.8)}" stroke-linecap="round" stroke-dasharray="1.8 1.8"/>`
+    if (detail >= 1) s += `<path d="${path}" fill="none" stroke="${A.deep}" stroke-width="${sw(0.4)}" opacity="0.25" transform="translate(0.9 0)"/>`
+    if (detail >= 2) s += `<path d="M-0.6 6V-5" stroke="#FFFFFF" stroke-width="0.5" stroke-linecap="round" opacity="0.6"/>`
+    return { front: `<g transform="translate(${f(x + 2.6)} ${f(y - 4.6)}) rotate(10) scale(1.35)">${s}</g>${nub(ctx, x, y)}` }
+  },
+  surfboard(ctx) {
+    // A surfboard stood on its tail beside the Flungie, taller than its head, with a stripe down it and a fin.
+    const { A, A2, G, detail, sw } = ctx
+    const { x, y } = handAt(ctx)
+    const stripe = A2 ?? { base: '#FFFFFF', shade: '#E6E4EE', light: '#FFFFFF', deep: '#C9C6D4' }
+    const bx = x + 5.4
+    const top = -G.hh - 10
+    const bottom = y + 10
+    const mid = (top + bottom) / 2
+    const board = `M${f(bx)} ${f(top)}C${f(bx + 9)} ${f(top + 5)} ${f(bx + 8.4)} ${f(bottom - 5)} ${f(bx)} ${f(bottom)}C${f(bx - 8.4)} ${f(bottom - 5)} ${f(bx - 9)} ${f(top + 5)} ${f(bx)} ${f(top)}Z`
+    let s = `<path d="${board}" fill="${A.base}" stroke="${A.shade}" stroke-width="${sw(0.7)}"/>`
+    s += `<path d="M${f(bx - 1)} ${f(top + 3)}L${f(bx + 1)} ${f(top + 3)}L${f(bx + 1)} ${f(bottom - 3)}L${f(bx - 1)} ${f(bottom - 3)}Z" fill="${stripe.base === A.base ? '#FFFFFF' : stripe.base}"/>`
+    if (detail >= 1) s += `<path d="M${f(bx - 4.4)} ${f(mid - 7)}Q${f(bx - 5)} ${f(mid)} ${f(bx - 4.2)} ${f(mid + 7)}" fill="none" stroke="#FFFFFF" stroke-width="${sw(0.8)}" stroke-linecap="round" opacity="0.5"/>`
+    return { back: `<g transform="rotate(8 ${f(bx)} ${f(y)})">${s}</g>`, front: nub(ctx, x, y) }
+  },
 }
