@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.4.0](https://github.com/flung-official/flung-sdk/compare/flungies-v0.3.0...flungies-v0.4.0) (2026-12-08)
+
+
+### Added
+
+* **flungies:** ten more things to wear and hold ([0acf44c](https://github.com/flung-official/flung-sdk/commit/0acf44c2bf7b6ed45550d91ed4b013c96998ad86))
+
+
+### Fixed
+
+* **flungies:** the Santa hat is a cone that flops over to its pom-pom ([559bd54](https://github.com/flung-official/flung-sdk/commit/559bd547e9177e4d0a5005ee2163338b91b1c892))
+
 ## [0.3.0](https://github.com/flung-official/flung-sdk/compare/flungies-v0.2.0...flungies-v0.3.0) (2026-11-11)
 
 
