@@ -12,6 +12,9 @@ const MAX_RETRY_MS = 8_000
 const RETRYABLE_STATUSES = new Set([408, 409, 429, 500, 502, 503, 504])
 export const DEFAULT_BASE_URL = 'https://api.flung.dev'
 const IDEMPOTENCY_HEADER = 'idempotency-key'
+/** Names the SDK to the API, which counts a post scheduled from it under the source `sdk`. No version or machine detail. */
+const CLIENT_HEADER = 'x-flung-client'
+const CLIENT_NAME = 'sdk/1'
 const CONNECT_POLL_MS = 2_000
 /** A little over a session's ten minutes, so the last poll sees it expire. */
 const CONNECT_WAIT_MS = 11 * 60_000
@@ -137,11 +140,12 @@ function buildClient(options: FlungOptions): Client {
       baseUrl: (options.baseUrl ?? DEFAULT_BASE_URL).replace(/\/+$/, ''),
       throwOnError: true,
       auth: options.apiKey,
-      fetch: retryingFetch(options.fetch ?? ((input, init) => fetch(input, init)), options.maxRetries ?? DEFAULT_MAX_RETRIES, options.timeoutMs ?? DEFAULT_TIMEOUT_MS),
+      fetch: retryingFetch(options.fetch, options.maxRetries ?? DEFAULT_MAX_RETRIES, options.timeoutMs ?? DEFAULT_TIMEOUT_MS),
     }),
   )
   client.interceptors.request.use((request) => {
     if (request.method === 'POST' && !request.headers.has(IDEMPOTENCY_HEADER)) request.headers.set(IDEMPOTENCY_HEADER, crypto.randomUUID())
+    if (!request.headers.has(CLIENT_HEADER)) request.headers.set(CLIENT_HEADER, CLIENT_NAME)
     return request
   })
   client.interceptors.error.use((error, response) => FlungError.from(error, response))
@@ -149,17 +153,18 @@ function buildClient(options: FlungOptions): Client {
 }
 
 /**
- * Wraps `fetch` with timeouts and retries. Each attempt sends a fresh clone of the request, since a body can be read
- * only once.
+ * Wraps `fetch` (the global one, looked up on each attempt, when `inner` is undefined) with timeouts and retries. Each attempt
+ * sends a fresh clone of the request, since a body can be read only once.
  */
-export function retryingFetch(inner: typeof fetch, maxRetries: number, timeoutMs: number): typeof fetch {
+export function retryingFetch(inner: typeof fetch | undefined, maxRetries: number, timeoutMs: number): typeof fetch {
+  const send = (request: Request, signal: AbortSignal) => (inner === undefined ? fetch(request, { signal }) : inner(request, { signal }))
   return async (input, init) => {
     const original = new Request(input, init)
     for (let attempt = 0; ; attempt += 1) {
       const last = attempt >= maxRetries
       let response: Response
       try {
-        response = await inner(original.clone(), { signal: AbortSignal.any([original.signal, AbortSignal.timeout(timeoutMs)]) })
+        response = await send(original.clone(), AbortSignal.any([original.signal, AbortSignal.timeout(timeoutMs)]))
       } catch (error) {
         // The caller's own abort is final; anything else (a reset, a DNS failure, our timeout) is worth another try.
         if (last || original.signal.aborted) throw error
