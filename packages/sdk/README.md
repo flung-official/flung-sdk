@@ -66,9 +66,25 @@ JPEG, PNG and WebP up to 20 MB, GIF 15 MB, MP4 and QuickTime 1 GB; `uploadMedia`
 | Bluesky | 4 images up to 1 MB, or a video up to 100 MB |
 | Pinterest | 5 images, or a video up to 1 GB, pinned to the post's board or the account's default |
 | Farcaster | 2 images, or a video up to 100 MB, embedded by a permanent link |
-| YouTube, TikTok | One video |
+| TikTok | One video, posted straight to the profile, or with `toInbox: true` sent to the creator's TikTok inbox as a draft to finish in TikTok |
 
 A post a platform cannot carry is refused when it is created, not when it fails to publish.
+
+### YouTube is used in Flung itself
+
+YouTube's terms do not allow posting to it, or replying on it, through an API key, OAuth, MCP or this SDK, so Flung offers it only in the Flung app, where a person approves each upload and reply. A call that names a YouTube account is refused with `platform_in_app_only` (403), and a call made for a person's automation, feed or repeating post with `platform_needs_person`. YouTube accounts are left out of `flung.accounts.list()`, and no `post.*` or `account.*` webhook mentions them. Branch on the codes, not the message:
+
+```ts
+import { FlungError } from '@flung.dev/sdk'
+
+try {
+  await flung.posts.create({ content: 'New video.', accountIds })
+} catch (error) {
+  if (error instanceof FlungError && error.code === 'platform_in_app_only') {
+    // Leave YouTube out of the post, or ask the person to schedule it in Flung.
+  } else throw error
+}
+```
 
 ## Connecting accounts without a UI
 
