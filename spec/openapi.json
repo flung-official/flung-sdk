@@ -1224,6 +1224,8 @@
                   "account_paused",
                   "account_disconnected",
                   "approval_required",
+                  "platform_in_app_only",
+                  "platform_needs_person",
                   "approval_decided",
                   "not_configured",
                   "connect_failed",
@@ -4092,7 +4094,7 @@
               "repost",
               "delete"
             ],
-            "description": "`comment` (on linkedin, threads, instagram, youtube, bluesky, mastodon, farcaster, facebook), `repost` on the same account (x, mastodon, bluesky) or `delete` (x, mastodon, bluesky, facebook, linkedin, telegram, wordpress, tumblr, vimeo, nostr, misskey, devto, ghost, hashnode, slack, kick, blogger, webflow, github, micropub, qiita)."
+            "description": "`comment` (on linkedin, threads, instagram, bluesky, mastodon, farcaster, facebook), `repost` on the same account (x, mastodon, bluesky) or `delete` (x, mastodon, bluesky, facebook, linkedin, telegram, wordpress, tumblr, vimeo, nostr, misskey, devto, ghost, hashnode, slack, kick, blogger, webflow, github, micropub, qiita)."
           },
           "afterMinutes": {
             "type": "integer",
@@ -8368,6 +8370,9 @@
                   },
                   "brandedContent": {
                     "type": "boolean"
+                  },
+                  "toInbox": {
+                    "type": "boolean"
                   }
                 }
               },
@@ -8802,6 +8807,9 @@
                 "type": "boolean"
               },
               "brandedContent": {
+                "type": "boolean"
+              },
+              "toInbox": {
                 "type": "boolean"
               }
             }
@@ -11155,6 +11163,10 @@
                     "type": "boolean",
                     "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
                   },
+                  "toInbox": {
+                    "type": "boolean",
+                    "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
+                  },
                   "collaborators": {
                     "type": "array",
                     "items": {
@@ -11305,6 +11317,10 @@
                   "brandedContent": {
                     "type": "boolean",
                     "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
+                  },
+                  "toInbox": {
+                    "type": "boolean",
+                    "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
                   },
                   "collaborators": {
                     "type": "array",
@@ -11457,6 +11473,10 @@
                     "type": "boolean",
                     "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
                   },
+                  "toInbox": {
+                    "type": "boolean",
+                    "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
+                  },
                   "collaborators": {
                     "type": "array",
                     "items": {
@@ -11607,6 +11627,10 @@
                   "brandedContent": {
                     "type": "boolean",
                     "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
+                  },
+                  "toInbox": {
+                    "type": "boolean",
+                    "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
                   },
                   "collaborators": {
                     "type": "array",
@@ -11759,6 +11783,10 @@
                     "type": "boolean",
                     "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
                   },
+                  "toInbox": {
+                    "type": "boolean",
+                    "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
+                  },
                   "collaborators": {
                     "type": "array",
                     "items": {
@@ -11909,6 +11937,10 @@
                   "brandedContent": {
                     "type": "boolean",
                     "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
+                  },
+                  "toInbox": {
+                    "type": "boolean",
+                    "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
                   },
                   "collaborators": {
                     "type": "array",
@@ -12061,6 +12093,10 @@
                     "type": "boolean",
                     "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
                   },
+                  "toInbox": {
+                    "type": "boolean",
+                    "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
+                  },
                   "collaborators": {
                     "type": "array",
                     "items": {
@@ -12211,6 +12247,10 @@
                   "brandedContent": {
                     "type": "boolean",
                     "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
+                  },
+                  "toInbox": {
+                    "type": "boolean",
+                    "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
                   },
                   "collaborators": {
                     "type": "array",
@@ -12363,6 +12403,10 @@
                     "type": "boolean",
                     "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
                   },
+                  "toInbox": {
+                    "type": "boolean",
+                    "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
+                  },
                   "collaborators": {
                     "type": "array",
                     "items": {
@@ -12513,6 +12557,10 @@
                   "brandedContent": {
                     "type": "boolean",
                     "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
+                  },
+                  "toInbox": {
+                    "type": "boolean",
+                    "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
                   },
                   "collaborators": {
                     "type": "array",
@@ -12665,6 +12713,10 @@
                     "type": "boolean",
                     "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
                   },
+                  "toInbox": {
+                    "type": "boolean",
+                    "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
+                  },
                   "collaborators": {
                     "type": "array",
                     "items": {
@@ -12815,6 +12867,10 @@
                   "brandedContent": {
                     "type": "boolean",
                     "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
+                  },
+                  "toInbox": {
+                    "type": "boolean",
+                    "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
                   },
                   "collaborators": {
                     "type": "array",
@@ -12967,6 +13023,10 @@
                     "type": "boolean",
                     "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
                   },
+                  "toInbox": {
+                    "type": "boolean",
+                    "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
+                  },
                   "collaborators": {
                     "type": "array",
                     "items": {
@@ -13117,6 +13177,10 @@
                   "brandedContent": {
                     "type": "boolean",
                     "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
+                  },
+                  "toInbox": {
+                    "type": "boolean",
+                    "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
                   },
                   "collaborators": {
                     "type": "array",
@@ -13269,6 +13333,10 @@
                     "type": "boolean",
                     "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
                   },
+                  "toInbox": {
+                    "type": "boolean",
+                    "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
+                  },
                   "collaborators": {
                     "type": "array",
                     "items": {
@@ -13419,6 +13487,10 @@
                   "brandedContent": {
                     "type": "boolean",
                     "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
+                  },
+                  "toInbox": {
+                    "type": "boolean",
+                    "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
                   },
                   "collaborators": {
                     "type": "array",
@@ -13571,6 +13643,10 @@
                     "type": "boolean",
                     "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
                   },
+                  "toInbox": {
+                    "type": "boolean",
+                    "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
+                  },
                   "collaborators": {
                     "type": "array",
                     "items": {
@@ -13721,6 +13797,10 @@
                   "brandedContent": {
                     "type": "boolean",
                     "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
+                  },
+                  "toInbox": {
+                    "type": "boolean",
+                    "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
                   },
                   "collaborators": {
                     "type": "array",
@@ -13873,6 +13953,10 @@
                     "type": "boolean",
                     "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
                   },
+                  "toInbox": {
+                    "type": "boolean",
+                    "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
+                  },
                   "collaborators": {
                     "type": "array",
                     "items": {
@@ -14023,6 +14107,10 @@
                   "brandedContent": {
                     "type": "boolean",
                     "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
+                  },
+                  "toInbox": {
+                    "type": "boolean",
+                    "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
                   },
                   "collaborators": {
                     "type": "array",
@@ -14175,6 +14263,10 @@
                     "type": "boolean",
                     "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
                   },
+                  "toInbox": {
+                    "type": "boolean",
+                    "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
+                  },
                   "collaborators": {
                     "type": "array",
                     "items": {
@@ -14325,6 +14417,10 @@
                   "brandedContent": {
                     "type": "boolean",
                     "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
+                  },
+                  "toInbox": {
+                    "type": "boolean",
+                    "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
                   },
                   "collaborators": {
                     "type": "array",
@@ -14477,6 +14573,10 @@
                     "type": "boolean",
                     "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
                   },
+                  "toInbox": {
+                    "type": "boolean",
+                    "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
+                  },
                   "collaborators": {
                     "type": "array",
                     "items": {
@@ -14627,6 +14727,10 @@
                   "brandedContent": {
                     "type": "boolean",
                     "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
+                  },
+                  "toInbox": {
+                    "type": "boolean",
+                    "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
                   },
                   "collaborators": {
                     "type": "array",
@@ -14779,6 +14883,10 @@
                     "type": "boolean",
                     "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
                   },
+                  "toInbox": {
+                    "type": "boolean",
+                    "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
+                  },
                   "collaborators": {
                     "type": "array",
                     "items": {
@@ -14929,6 +15037,10 @@
                   "brandedContent": {
                     "type": "boolean",
                     "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
+                  },
+                  "toInbox": {
+                    "type": "boolean",
+                    "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
                   },
                   "collaborators": {
                     "type": "array",
@@ -15081,6 +15193,10 @@
                     "type": "boolean",
                     "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
                   },
+                  "toInbox": {
+                    "type": "boolean",
+                    "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
+                  },
                   "collaborators": {
                     "type": "array",
                     "items": {
@@ -15231,6 +15347,10 @@
                   "brandedContent": {
                     "type": "boolean",
                     "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
+                  },
+                  "toInbox": {
+                    "type": "boolean",
+                    "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
                   },
                   "collaborators": {
                     "type": "array",
@@ -15383,6 +15503,10 @@
                     "type": "boolean",
                     "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
                   },
+                  "toInbox": {
+                    "type": "boolean",
+                    "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
+                  },
                   "collaborators": {
                     "type": "array",
                     "items": {
@@ -15533,6 +15657,10 @@
                   "brandedContent": {
                     "type": "boolean",
                     "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
+                  },
+                  "toInbox": {
+                    "type": "boolean",
+                    "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
                   },
                   "collaborators": {
                     "type": "array",
@@ -15685,6 +15813,10 @@
                     "type": "boolean",
                     "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
                   },
+                  "toInbox": {
+                    "type": "boolean",
+                    "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
+                  },
                   "collaborators": {
                     "type": "array",
                     "items": {
@@ -15836,6 +15968,10 @@
                     "type": "boolean",
                     "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
                   },
+                  "toInbox": {
+                    "type": "boolean",
+                    "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
+                  },
                   "collaborators": {
                     "type": "array",
                     "items": {
@@ -15986,6 +16122,10 @@
                   "brandedContent": {
                     "type": "boolean",
                     "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
+                  },
+                  "toInbox": {
+                    "type": "boolean",
+                    "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
                   },
                   "collaborators": {
                     "type": "array",
@@ -16312,6 +16452,10 @@
                     "type": "boolean",
                     "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
                   },
+                  "toInbox": {
+                    "type": "boolean",
+                    "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
+                  },
                   "collaborators": {
                     "type": "array",
                     "items": {
@@ -16462,6 +16606,10 @@
                   "brandedContent": {
                     "type": "boolean",
                     "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
+                  },
+                  "toInbox": {
+                    "type": "boolean",
+                    "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
                   },
                   "collaborators": {
                     "type": "array",
@@ -16614,6 +16762,10 @@
                     "type": "boolean",
                     "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
                   },
+                  "toInbox": {
+                    "type": "boolean",
+                    "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
+                  },
                   "collaborators": {
                     "type": "array",
                     "items": {
@@ -16764,6 +16916,10 @@
                   "brandedContent": {
                     "type": "boolean",
                     "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
+                  },
+                  "toInbox": {
+                    "type": "boolean",
+                    "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
                   },
                   "collaborators": {
                     "type": "array",
@@ -16916,6 +17072,10 @@
                     "type": "boolean",
                     "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
                   },
+                  "toInbox": {
+                    "type": "boolean",
+                    "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
+                  },
                   "collaborators": {
                     "type": "array",
                     "items": {
@@ -17066,6 +17226,10 @@
                   "brandedContent": {
                     "type": "boolean",
                     "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
+                  },
+                  "toInbox": {
+                    "type": "boolean",
+                    "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
                   },
                   "collaborators": {
                     "type": "array",
@@ -17218,6 +17382,10 @@
                     "type": "boolean",
                     "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
                   },
+                  "toInbox": {
+                    "type": "boolean",
+                    "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
+                  },
                   "collaborators": {
                     "type": "array",
                     "items": {
@@ -17368,6 +17536,10 @@
                   "brandedContent": {
                     "type": "boolean",
                     "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
+                  },
+                  "toInbox": {
+                    "type": "boolean",
+                    "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
                   },
                   "collaborators": {
                     "type": "array",
@@ -17520,6 +17692,10 @@
                     "type": "boolean",
                     "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
                   },
+                  "toInbox": {
+                    "type": "boolean",
+                    "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
+                  },
                   "collaborators": {
                     "type": "array",
                     "items": {
@@ -17670,6 +17846,10 @@
                   "brandedContent": {
                     "type": "boolean",
                     "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
+                  },
+                  "toInbox": {
+                    "type": "boolean",
+                    "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
                   },
                   "collaborators": {
                     "type": "array",
@@ -17822,6 +18002,10 @@
                     "type": "boolean",
                     "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
                   },
+                  "toInbox": {
+                    "type": "boolean",
+                    "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
+                  },
                   "collaborators": {
                     "type": "array",
                     "items": {
@@ -17972,6 +18156,10 @@
                   "brandedContent": {
                     "type": "boolean",
                     "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
+                  },
+                  "toInbox": {
+                    "type": "boolean",
+                    "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
                   },
                   "collaborators": {
                     "type": "array",
@@ -18124,6 +18312,10 @@
                     "type": "boolean",
                     "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
                   },
+                  "toInbox": {
+                    "type": "boolean",
+                    "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
+                  },
                   "collaborators": {
                     "type": "array",
                     "items": {
@@ -18274,6 +18466,10 @@
                   "brandedContent": {
                     "type": "boolean",
                     "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
+                  },
+                  "toInbox": {
+                    "type": "boolean",
+                    "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
                   },
                   "collaborators": {
                     "type": "array",
@@ -18426,6 +18622,10 @@
                     "type": "boolean",
                     "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
                   },
+                  "toInbox": {
+                    "type": "boolean",
+                    "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
+                  },
                   "collaborators": {
                     "type": "array",
                     "items": {
@@ -18576,6 +18776,10 @@
                   "brandedContent": {
                     "type": "boolean",
                     "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
+                  },
+                  "toInbox": {
+                    "type": "boolean",
+                    "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
                   },
                   "collaborators": {
                     "type": "array",
@@ -18728,6 +18932,10 @@
                     "type": "boolean",
                     "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
                   },
+                  "toInbox": {
+                    "type": "boolean",
+                    "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
+                  },
                   "collaborators": {
                     "type": "array",
                     "items": {
@@ -18878,6 +19086,10 @@
                   "brandedContent": {
                     "type": "boolean",
                     "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
+                  },
+                  "toInbox": {
+                    "type": "boolean",
+                    "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
                   },
                   "collaborators": {
                     "type": "array",
@@ -19030,6 +19242,10 @@
                     "type": "boolean",
                     "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
                   },
+                  "toInbox": {
+                    "type": "boolean",
+                    "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
+                  },
                   "collaborators": {
                     "type": "array",
                     "items": {
@@ -19180,6 +19396,10 @@
                   "brandedContent": {
                     "type": "boolean",
                     "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
+                  },
+                  "toInbox": {
+                    "type": "boolean",
+                    "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
                   },
                   "collaborators": {
                     "type": "array",
@@ -19332,6 +19552,10 @@
                     "type": "boolean",
                     "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
                   },
+                  "toInbox": {
+                    "type": "boolean",
+                    "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
+                  },
                   "collaborators": {
                     "type": "array",
                     "items": {
@@ -19482,6 +19706,10 @@
                   "brandedContent": {
                     "type": "boolean",
                     "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
+                  },
+                  "toInbox": {
+                    "type": "boolean",
+                    "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
                   },
                   "collaborators": {
                     "type": "array",
@@ -19634,6 +19862,10 @@
                     "type": "boolean",
                     "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
                   },
+                  "toInbox": {
+                    "type": "boolean",
+                    "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
+                  },
                   "collaborators": {
                     "type": "array",
                     "items": {
@@ -19784,6 +20016,10 @@
                   "brandedContent": {
                     "type": "boolean",
                     "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
+                  },
+                  "toInbox": {
+                    "type": "boolean",
+                    "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
                   },
                   "collaborators": {
                     "type": "array",
@@ -19936,6 +20172,10 @@
                     "type": "boolean",
                     "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
                   },
+                  "toInbox": {
+                    "type": "boolean",
+                    "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
+                  },
                   "collaborators": {
                     "type": "array",
                     "items": {
@@ -20086,6 +20326,10 @@
                   "brandedContent": {
                     "type": "boolean",
                     "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
+                  },
+                  "toInbox": {
+                    "type": "boolean",
+                    "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
                   },
                   "collaborators": {
                     "type": "array",
@@ -20238,6 +20482,10 @@
                     "type": "boolean",
                     "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
                   },
+                  "toInbox": {
+                    "type": "boolean",
+                    "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
+                  },
                   "collaborators": {
                     "type": "array",
                     "items": {
@@ -20388,6 +20636,10 @@
                   "brandedContent": {
                     "type": "boolean",
                     "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
+                  },
+                  "toInbox": {
+                    "type": "boolean",
+                    "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
                   },
                   "collaborators": {
                     "type": "array",
@@ -20540,6 +20792,10 @@
                     "type": "boolean",
                     "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
                   },
+                  "toInbox": {
+                    "type": "boolean",
+                    "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
+                  },
                   "collaborators": {
                     "type": "array",
                     "items": {
@@ -20690,6 +20946,10 @@
                   "brandedContent": {
                     "type": "boolean",
                     "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
+                  },
+                  "toInbox": {
+                    "type": "boolean",
+                    "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
                   },
                   "collaborators": {
                     "type": "array",
@@ -20842,6 +21102,10 @@
                     "type": "boolean",
                     "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
                   },
+                  "toInbox": {
+                    "type": "boolean",
+                    "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
+                  },
                   "collaborators": {
                     "type": "array",
                     "items": {
@@ -20993,6 +21257,10 @@
                     "type": "boolean",
                     "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
                   },
+                  "toInbox": {
+                    "type": "boolean",
+                    "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
+                  },
                   "collaborators": {
                     "type": "array",
                     "items": {
@@ -21143,6 +21411,10 @@
                   "brandedContent": {
                     "type": "boolean",
                     "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
+                  },
+                  "toInbox": {
+                    "type": "boolean",
+                    "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
                   },
                   "collaborators": {
                     "type": "array",
@@ -24122,6 +24394,10 @@
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
                           },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
+                          },
                           "collaborators": {
                             "type": "array",
                             "items": {
@@ -24272,6 +24548,10 @@
                           "brandedContent": {
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
+                          },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
                           },
                           "collaborators": {
                             "type": "array",
@@ -24424,6 +24704,10 @@
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
                           },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
+                          },
                           "collaborators": {
                             "type": "array",
                             "items": {
@@ -24574,6 +24858,10 @@
                           "brandedContent": {
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
+                          },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
                           },
                           "collaborators": {
                             "type": "array",
@@ -24726,6 +25014,10 @@
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
                           },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
+                          },
                           "collaborators": {
                             "type": "array",
                             "items": {
@@ -24876,6 +25168,10 @@
                           "brandedContent": {
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
+                          },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
                           },
                           "collaborators": {
                             "type": "array",
@@ -25028,6 +25324,10 @@
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
                           },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
+                          },
                           "collaborators": {
                             "type": "array",
                             "items": {
@@ -25178,6 +25478,10 @@
                           "brandedContent": {
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
+                          },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
                           },
                           "collaborators": {
                             "type": "array",
@@ -25330,6 +25634,10 @@
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
                           },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
+                          },
                           "collaborators": {
                             "type": "array",
                             "items": {
@@ -25480,6 +25788,10 @@
                           "brandedContent": {
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
+                          },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
                           },
                           "collaborators": {
                             "type": "array",
@@ -25632,6 +25944,10 @@
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
                           },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
+                          },
                           "collaborators": {
                             "type": "array",
                             "items": {
@@ -25782,6 +26098,10 @@
                           "brandedContent": {
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
+                          },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
                           },
                           "collaborators": {
                             "type": "array",
@@ -25934,6 +26254,10 @@
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
                           },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
+                          },
                           "collaborators": {
                             "type": "array",
                             "items": {
@@ -26084,6 +26408,10 @@
                           "brandedContent": {
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
+                          },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
                           },
                           "collaborators": {
                             "type": "array",
@@ -26236,6 +26564,10 @@
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
                           },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
+                          },
                           "collaborators": {
                             "type": "array",
                             "items": {
@@ -26386,6 +26718,10 @@
                           "brandedContent": {
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
+                          },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
                           },
                           "collaborators": {
                             "type": "array",
@@ -26538,6 +26874,10 @@
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
                           },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
+                          },
                           "collaborators": {
                             "type": "array",
                             "items": {
@@ -26688,6 +27028,10 @@
                           "brandedContent": {
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
+                          },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
                           },
                           "collaborators": {
                             "type": "array",
@@ -26840,6 +27184,10 @@
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
                           },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
+                          },
                           "collaborators": {
                             "type": "array",
                             "items": {
@@ -26990,6 +27338,10 @@
                           "brandedContent": {
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
+                          },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
                           },
                           "collaborators": {
                             "type": "array",
@@ -27142,6 +27494,10 @@
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
                           },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
+                          },
                           "collaborators": {
                             "type": "array",
                             "items": {
@@ -27292,6 +27648,10 @@
                           "brandedContent": {
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
+                          },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
                           },
                           "collaborators": {
                             "type": "array",
@@ -27444,6 +27804,10 @@
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
                           },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
+                          },
                           "collaborators": {
                             "type": "array",
                             "items": {
@@ -27594,6 +27958,10 @@
                           "brandedContent": {
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
+                          },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
                           },
                           "collaborators": {
                             "type": "array",
@@ -27746,6 +28114,10 @@
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
                           },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
+                          },
                           "collaborators": {
                             "type": "array",
                             "items": {
@@ -27896,6 +28268,10 @@
                           "brandedContent": {
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
+                          },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
                           },
                           "collaborators": {
                             "type": "array",
@@ -28048,6 +28424,10 @@
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
                           },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
+                          },
                           "collaborators": {
                             "type": "array",
                             "items": {
@@ -28198,6 +28578,10 @@
                           "brandedContent": {
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
+                          },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
                           },
                           "collaborators": {
                             "type": "array",
@@ -28350,6 +28734,10 @@
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
                           },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
+                          },
                           "collaborators": {
                             "type": "array",
                             "items": {
@@ -28500,6 +28888,10 @@
                           "brandedContent": {
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
+                          },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
                           },
                           "collaborators": {
                             "type": "array",
@@ -28652,6 +29044,10 @@
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
                           },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
+                          },
                           "collaborators": {
                             "type": "array",
                             "items": {
@@ -28803,6 +29199,10 @@
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
                           },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
+                          },
                           "collaborators": {
                             "type": "array",
                             "items": {
@@ -28953,6 +29353,10 @@
                           "brandedContent": {
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
+                          },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
                           },
                           "collaborators": {
                             "type": "array",
@@ -29562,6 +29966,10 @@
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
                           },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
+                          },
                           "collaborators": {
                             "type": "array",
                             "items": {
@@ -29712,6 +30120,10 @@
                           "brandedContent": {
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
+                          },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
                           },
                           "collaborators": {
                             "type": "array",
@@ -29864,6 +30276,10 @@
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
                           },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
+                          },
                           "collaborators": {
                             "type": "array",
                             "items": {
@@ -30014,6 +30430,10 @@
                           "brandedContent": {
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
+                          },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
                           },
                           "collaborators": {
                             "type": "array",
@@ -30166,6 +30586,10 @@
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
                           },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
+                          },
                           "collaborators": {
                             "type": "array",
                             "items": {
@@ -30316,6 +30740,10 @@
                           "brandedContent": {
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
+                          },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
                           },
                           "collaborators": {
                             "type": "array",
@@ -30468,6 +30896,10 @@
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
                           },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
+                          },
                           "collaborators": {
                             "type": "array",
                             "items": {
@@ -30618,6 +31050,10 @@
                           "brandedContent": {
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
+                          },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
                           },
                           "collaborators": {
                             "type": "array",
@@ -30770,6 +31206,10 @@
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
                           },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
+                          },
                           "collaborators": {
                             "type": "array",
                             "items": {
@@ -30920,6 +31360,10 @@
                           "brandedContent": {
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
+                          },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
                           },
                           "collaborators": {
                             "type": "array",
@@ -31072,6 +31516,10 @@
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
                           },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
+                          },
                           "collaborators": {
                             "type": "array",
                             "items": {
@@ -31222,6 +31670,10 @@
                           "brandedContent": {
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
+                          },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
                           },
                           "collaborators": {
                             "type": "array",
@@ -31374,6 +31826,10 @@
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
                           },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
+                          },
                           "collaborators": {
                             "type": "array",
                             "items": {
@@ -31524,6 +31980,10 @@
                           "brandedContent": {
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
+                          },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
                           },
                           "collaborators": {
                             "type": "array",
@@ -31676,6 +32136,10 @@
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
                           },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
+                          },
                           "collaborators": {
                             "type": "array",
                             "items": {
@@ -31826,6 +32290,10 @@
                           "brandedContent": {
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
+                          },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
                           },
                           "collaborators": {
                             "type": "array",
@@ -31978,6 +32446,10 @@
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
                           },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
+                          },
                           "collaborators": {
                             "type": "array",
                             "items": {
@@ -32128,6 +32600,10 @@
                           "brandedContent": {
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
+                          },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
                           },
                           "collaborators": {
                             "type": "array",
@@ -32280,6 +32756,10 @@
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
                           },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
+                          },
                           "collaborators": {
                             "type": "array",
                             "items": {
@@ -32430,6 +32910,10 @@
                           "brandedContent": {
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
+                          },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
                           },
                           "collaborators": {
                             "type": "array",
@@ -32582,6 +33066,10 @@
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
                           },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
+                          },
                           "collaborators": {
                             "type": "array",
                             "items": {
@@ -32732,6 +33220,10 @@
                           "brandedContent": {
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
+                          },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
                           },
                           "collaborators": {
                             "type": "array",
@@ -32884,6 +33376,10 @@
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
                           },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
+                          },
                           "collaborators": {
                             "type": "array",
                             "items": {
@@ -33034,6 +33530,10 @@
                           "brandedContent": {
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
+                          },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
                           },
                           "collaborators": {
                             "type": "array",
@@ -33186,6 +33686,10 @@
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
                           },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
+                          },
                           "collaborators": {
                             "type": "array",
                             "items": {
@@ -33336,6 +33840,10 @@
                           "brandedContent": {
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
+                          },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
                           },
                           "collaborators": {
                             "type": "array",
@@ -33488,6 +33996,10 @@
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
                           },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
+                          },
                           "collaborators": {
                             "type": "array",
                             "items": {
@@ -33638,6 +34150,10 @@
                           "brandedContent": {
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
+                          },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
                           },
                           "collaborators": {
                             "type": "array",
@@ -33790,6 +34306,10 @@
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
                           },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
+                          },
                           "collaborators": {
                             "type": "array",
                             "items": {
@@ -33940,6 +34460,10 @@
                           "brandedContent": {
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
+                          },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
                           },
                           "collaborators": {
                             "type": "array",
@@ -34092,6 +34616,10 @@
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
                           },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
+                          },
                           "collaborators": {
                             "type": "array",
                             "items": {
@@ -34243,6 +34771,10 @@
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
                           },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
+                          },
                           "collaborators": {
                             "type": "array",
                             "items": {
@@ -34393,6 +34925,10 @@
                           "brandedContent": {
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
+                          },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
                           },
                           "collaborators": {
                             "type": "array",
@@ -42713,6 +43249,10 @@
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
                           },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
+                          },
                           "collaborators": {
                             "type": "array",
                             "items": {
@@ -42863,6 +43403,10 @@
                           "brandedContent": {
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
+                          },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
                           },
                           "collaborators": {
                             "type": "array",
@@ -43015,6 +43559,10 @@
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
                           },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
+                          },
                           "collaborators": {
                             "type": "array",
                             "items": {
@@ -43165,6 +43713,10 @@
                           "brandedContent": {
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
+                          },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
                           },
                           "collaborators": {
                             "type": "array",
@@ -43317,6 +43869,10 @@
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
                           },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
+                          },
                           "collaborators": {
                             "type": "array",
                             "items": {
@@ -43467,6 +44023,10 @@
                           "brandedContent": {
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
+                          },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
                           },
                           "collaborators": {
                             "type": "array",
@@ -43619,6 +44179,10 @@
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
                           },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
+                          },
                           "collaborators": {
                             "type": "array",
                             "items": {
@@ -43769,6 +44333,10 @@
                           "brandedContent": {
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
+                          },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
                           },
                           "collaborators": {
                             "type": "array",
@@ -43921,6 +44489,10 @@
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
                           },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
+                          },
                           "collaborators": {
                             "type": "array",
                             "items": {
@@ -44071,6 +44643,10 @@
                           "brandedContent": {
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
+                          },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
                           },
                           "collaborators": {
                             "type": "array",
@@ -44223,6 +44799,10 @@
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
                           },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
+                          },
                           "collaborators": {
                             "type": "array",
                             "items": {
@@ -44373,6 +44953,10 @@
                           "brandedContent": {
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
+                          },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
                           },
                           "collaborators": {
                             "type": "array",
@@ -44525,6 +45109,10 @@
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
                           },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
+                          },
                           "collaborators": {
                             "type": "array",
                             "items": {
@@ -44675,6 +45263,10 @@
                           "brandedContent": {
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
+                          },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
                           },
                           "collaborators": {
                             "type": "array",
@@ -44827,6 +45419,10 @@
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
                           },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
+                          },
                           "collaborators": {
                             "type": "array",
                             "items": {
@@ -44977,6 +45573,10 @@
                           "brandedContent": {
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
+                          },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
                           },
                           "collaborators": {
                             "type": "array",
@@ -45129,6 +45729,10 @@
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
                           },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
+                          },
                           "collaborators": {
                             "type": "array",
                             "items": {
@@ -45279,6 +45883,10 @@
                           "brandedContent": {
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
+                          },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
                           },
                           "collaborators": {
                             "type": "array",
@@ -45431,6 +46039,10 @@
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
                           },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
+                          },
                           "collaborators": {
                             "type": "array",
                             "items": {
@@ -45581,6 +46193,10 @@
                           "brandedContent": {
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
+                          },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
                           },
                           "collaborators": {
                             "type": "array",
@@ -45733,6 +46349,10 @@
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
                           },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
+                          },
                           "collaborators": {
                             "type": "array",
                             "items": {
@@ -45883,6 +46503,10 @@
                           "brandedContent": {
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
+                          },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
                           },
                           "collaborators": {
                             "type": "array",
@@ -46035,6 +46659,10 @@
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
                           },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
+                          },
                           "collaborators": {
                             "type": "array",
                             "items": {
@@ -46185,6 +46813,10 @@
                           "brandedContent": {
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
+                          },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
                           },
                           "collaborators": {
                             "type": "array",
@@ -46337,6 +46969,10 @@
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
                           },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
+                          },
                           "collaborators": {
                             "type": "array",
                             "items": {
@@ -46487,6 +47123,10 @@
                           "brandedContent": {
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
+                          },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
                           },
                           "collaborators": {
                             "type": "array",
@@ -46639,6 +47279,10 @@
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
                           },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
+                          },
                           "collaborators": {
                             "type": "array",
                             "items": {
@@ -46789,6 +47433,10 @@
                           "brandedContent": {
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
+                          },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
                           },
                           "collaborators": {
                             "type": "array",
@@ -46941,6 +47589,10 @@
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
                           },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
+                          },
                           "collaborators": {
                             "type": "array",
                             "items": {
@@ -47091,6 +47743,10 @@
                           "brandedContent": {
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
+                          },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
                           },
                           "collaborators": {
                             "type": "array",
@@ -47243,6 +47899,10 @@
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
                           },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
+                          },
                           "collaborators": {
                             "type": "array",
                             "items": {
@@ -47394,6 +48054,10 @@
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
                           },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
+                          },
                           "collaborators": {
                             "type": "array",
                             "items": {
@@ -47544,6 +48208,10 @@
                           "brandedContent": {
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
+                          },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
                           },
                           "collaborators": {
                             "type": "array",
@@ -48040,6 +48708,10 @@
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
                           },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
+                          },
                           "collaborators": {
                             "type": "array",
                             "items": {
@@ -48190,6 +48862,10 @@
                           "brandedContent": {
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
+                          },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
                           },
                           "collaborators": {
                             "type": "array",
@@ -48342,6 +49018,10 @@
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
                           },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
+                          },
                           "collaborators": {
                             "type": "array",
                             "items": {
@@ -48492,6 +49172,10 @@
                           "brandedContent": {
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
+                          },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
                           },
                           "collaborators": {
                             "type": "array",
@@ -48644,6 +49328,10 @@
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
                           },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
+                          },
                           "collaborators": {
                             "type": "array",
                             "items": {
@@ -48794,6 +49482,10 @@
                           "brandedContent": {
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
+                          },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
                           },
                           "collaborators": {
                             "type": "array",
@@ -48946,6 +49638,10 @@
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
                           },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
+                          },
                           "collaborators": {
                             "type": "array",
                             "items": {
@@ -49096,6 +49792,10 @@
                           "brandedContent": {
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
+                          },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
                           },
                           "collaborators": {
                             "type": "array",
@@ -49248,6 +49948,10 @@
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
                           },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
+                          },
                           "collaborators": {
                             "type": "array",
                             "items": {
@@ -49398,6 +50102,10 @@
                           "brandedContent": {
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
+                          },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
                           },
                           "collaborators": {
                             "type": "array",
@@ -49550,6 +50258,10 @@
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
                           },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
+                          },
                           "collaborators": {
                             "type": "array",
                             "items": {
@@ -49700,6 +50412,10 @@
                           "brandedContent": {
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
+                          },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
                           },
                           "collaborators": {
                             "type": "array",
@@ -49852,6 +50568,10 @@
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
                           },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
+                          },
                           "collaborators": {
                             "type": "array",
                             "items": {
@@ -50002,6 +50722,10 @@
                           "brandedContent": {
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
+                          },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
                           },
                           "collaborators": {
                             "type": "array",
@@ -50154,6 +50878,10 @@
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
                           },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
+                          },
                           "collaborators": {
                             "type": "array",
                             "items": {
@@ -50304,6 +51032,10 @@
                           "brandedContent": {
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
+                          },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
                           },
                           "collaborators": {
                             "type": "array",
@@ -50456,6 +51188,10 @@
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
                           },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
+                          },
                           "collaborators": {
                             "type": "array",
                             "items": {
@@ -50606,6 +51342,10 @@
                           "brandedContent": {
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
+                          },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
                           },
                           "collaborators": {
                             "type": "array",
@@ -50758,6 +51498,10 @@
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
                           },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
+                          },
                           "collaborators": {
                             "type": "array",
                             "items": {
@@ -50908,6 +51652,10 @@
                           "brandedContent": {
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
+                          },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
                           },
                           "collaborators": {
                             "type": "array",
@@ -51060,6 +51808,10 @@
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
                           },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
+                          },
                           "collaborators": {
                             "type": "array",
                             "items": {
@@ -51210,6 +51962,10 @@
                           "brandedContent": {
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
+                          },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
                           },
                           "collaborators": {
                             "type": "array",
@@ -51362,6 +52118,10 @@
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
                           },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
+                          },
                           "collaborators": {
                             "type": "array",
                             "items": {
@@ -51512,6 +52272,10 @@
                           "brandedContent": {
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
+                          },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
                           },
                           "collaborators": {
                             "type": "array",
@@ -51664,6 +52428,10 @@
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
                           },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
+                          },
                           "collaborators": {
                             "type": "array",
                             "items": {
@@ -51814,6 +52582,10 @@
                           "brandedContent": {
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
+                          },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
                           },
                           "collaborators": {
                             "type": "array",
@@ -51966,6 +52738,10 @@
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
                           },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
+                          },
                           "collaborators": {
                             "type": "array",
                             "items": {
@@ -52116,6 +52892,10 @@
                           "brandedContent": {
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
+                          },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
                           },
                           "collaborators": {
                             "type": "array",
@@ -52268,6 +53048,10 @@
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
                           },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
+                          },
                           "collaborators": {
                             "type": "array",
                             "items": {
@@ -52418,6 +53202,10 @@
                           "brandedContent": {
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
+                          },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
                           },
                           "collaborators": {
                             "type": "array",
@@ -52570,6 +53358,10 @@
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
                           },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
+                          },
                           "collaborators": {
                             "type": "array",
                             "items": {
@@ -52721,6 +53513,10 @@
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
                           },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
+                          },
                           "collaborators": {
                             "type": "array",
                             "items": {
@@ -52871,6 +53667,10 @@
                           "brandedContent": {
                             "type": "boolean",
                             "description": "TikTok only: a paid partnership promoting a third party. Not allowed with SELF_ONLY."
+                          },
+                          "toInbox": {
+                            "type": "boolean",
+                            "description": "TikTok only: send the video to the creator's TikTok inbox as a draft, which they caption and post in TikTok, and not straight to their profile. The post's text and the other TikTok fields are not sent. TikTok holds at most 5 such drafts per creator in 24 hours. The account must have been connected since Flung began asking for TikTok's `video.upload` access."
                           },
                           "collaborators": {
                             "type": "array",
